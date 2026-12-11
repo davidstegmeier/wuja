@@ -48,6 +48,8 @@ set(WUJA_COPIES
     "Xiao|shared/src/ui/Theme.cpp|shared/src/ui/Theme.cpp"
     "Xiao|shared/src/ui/Widgets.cpp|shared/src/ui/Widgets.cpp"
     "Xiao|tests/CompanionTests.cpp|tests/CompanionTests.cpp"
+    "Xiao|link/KickMapReader.cpp|src/link/KickMapReader.cpp"
+    "Xiao|link/KickMapReader.h|src/link/KickMapReader.h"
     # Hong
     "Hong|dsp/Clipper.h|src/dsp/Clipper.h"
     "Hong|dsp/Dynamics.h|src/dsp/resonance/Dynamics.h"
@@ -61,6 +63,8 @@ set(WUJA_COPIES
     "Hong|link/KickMap.h|src/plugin/KickMap.h"
     "Hong|link/LinkBoard.cpp|src/plugin/LinkBoard.cpp"
     "Hong|link/LinkBoard.h|src/plugin/LinkBoard.h"
+    "Hong|link/KickMapReader.cpp|src/plugin/KickMapReader.cpp"
+    "Hong|link/KickMapReader.h|src/plugin/KickMapReader.h"
     # Heng
     "Heng|link/FelonyBoard.cpp|src/link/FelonyBoard.cpp"
     "Heng|link/FelonyBoard.h|src/link/FelonyBoard.h"
@@ -84,6 +88,7 @@ set(WUJA_COPIES
     "Liangu|shared/src/ui/LookAndFeel.cpp|shared/src/ui/LookAndFeel.cpp"
     "Liangu|shared/src/ui/Theme.cpp|shared/src/ui/Theme.cpp"
     "Liangu|shared/src/ui/Widgets.cpp|shared/src/ui/Widgets.cpp"
+    "Liangu|dsp/Clipper.h|src/dsp/Clipper.h"
     # Kai
     "Kai|link/LinkBoard.cpp|src/plugin/LinkBoard.cpp"
     "Kai|link/LinkBoard.h|src/plugin/LinkBoard.h"
@@ -114,6 +119,8 @@ set(WUJA_COPIES
     "Taixu|shared/src/ui/LookAndFeel.cpp|shared/src/ui/LookAndFeel.cpp"
     "Taixu|shared/src/ui/Theme.cpp|shared/src/ui/Theme.cpp"
     "Taixu|shared/src/ui/Widgets.cpp|shared/src/ui/Widgets.cpp"
+    "Taixu|link/KickMapReader.cpp|src/plugin/link/KickMapReader.cpp"
+    "Taixu|link/KickMapReader.h|src/plugin/link/KickMapReader.h"
     # Wuji
     "Wuji|companion/dsp/BandAnalyser.cpp|src/companion/dsp/BandAnalyser.cpp"
     "Wuji|companion/dsp/BandAnalyser.h|src/companion/dsp/BandAnalyser.h"
@@ -165,6 +172,8 @@ set(WUJA_COPIES
     "Evict|link/VocalMapReader.h|src/link/VocalMapReader.h"
     "Evict|render/Timing.h|src/render/Timing.h"
     "Evict|tests/CompanionTests.cpp|tests/companion/CompanionTests.cpp"
+    "Evict|link/KickMapReader.cpp|src/link/KickMapReader.cpp"
+    "Evict|link/KickMapReader.h|src/link/KickMapReader.h"
     # Lockdown
     "Lockdown|dsp/Clipper.h|src/dsp/Clipper.h"
     "Lockdown|dsp/Oversampler.cpp|src/dsp/Oversampler.cpp"
@@ -175,4 +184,6 @@ set(WUJA_COPIES
     "Lockdown|link/LinkBoard.h|src/link/LinkBoard.h"
     "Lockdown|link/LinkReader.cpp|src/link/LinkReader.cpp"
     "Lockdown|link/LinkReader.h|src/link/LinkReader.h"
+    "Lockdown|link/KickMapReader.cpp|src/link/KickMapReader.cpp"
+    "Lockdown|link/KickMapReader.h|src/link/KickMapReader.h"
 )

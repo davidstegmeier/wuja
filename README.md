@@ -26,7 +26,7 @@ Lockdown), so the folders can be called anything.
 
 ## What is in it
 
-`copies.cmake` lists every copy: which plugin, which file here, and its path in that plugin's repo. 53 files, 165
+`copies.cmake` lists every copy: which plugin, which file here, and its path in that plugin's repo. 55 files, 176
 copies, as of 11 December 2026:
 
 | Folder | What | Copies in |
@@ -36,21 +36,29 @@ copies, as of 11 December 2026:
 | | FELONY's board (`FelonyBoard`) | FELONY, VERDICT |
 | | The vocal map and its frame (`VocalMap`, `VocalFrame`) | WUJI, SHIV, EVICT |
 | | The vocal map's reader (`VocalMapReader`) | SHIV, EVICT |
+| | The kick map's reader (`KickMapReader`, EVICT's), in each plugin's namespace (below) | SHIV, FELONY, SCRAM, EVICT, LOCKDOWN |
 | | The link reader (`LinkReader`) | SHIV, LOCKDOWN |
 | | The song map's reader (`SongMapReader`) | MUGSHOT, EVICT |
 | `companion/` | SHIV CUT's carve and its parts (`Carve`, `Bells`, `Curve`, `Linear`, `Notes`, `Svf`, `VocalSources`) | SHIV, EVICT |
 | | The band analyser and FFT (`BandAnalyser`, `Fft`, `Fast`) | WUJI, SHIV, EVICT |
 | `dsp/` | SHIV's EQ: `Filters`, `Dynamics`, `Spectrum` | SHIV, FELONY, EVICT |
-| | FELONY's `Clipper` and `Oversampler` | FELONY, LOCKDOWN |
+| | FELONY's `Clipper` | FELONY, LOCKDOWN, MUGSHOT |
+| | FELONY's `Oversampler` | FELONY, LOCKDOWN |
 | | The vocal tap (`VocalTap`) | WUJI, SHIV, EVICT |
 | `render/` | `Timing.h` | SHIV, EVICT |
 | `tests/` | The carve's tests (`CompanionTests.cpp`) | SHIV, EVICT |
 | `shared/` | The `wuja` library: primitives, WAV, Theme, LookAndFeel, widgets (its own README) | KAI, SCRAM, SHIV, MUGSHOT |
 
+The kick map's reader is one file in five namespaces: each plugin keeps a `KickMapPlace.h` beside it (not shared) that
+includes its kick types and defines `WUJA_KICKMAP_NAMESPACE` (xiao, hong, taixu, evict, lockdown), and the reader is
+`<that namespace>::link`. Sharing it carried EVICT's ROLE KICK (an EVICT on the kick track as a source) to SHIV,
+FELONY and SCRAM, whose copies had missed it. MUGSHOT takes FELONY's clipper in FELONY's namespace (its bus has a
+using-declaration); a kit rendered through it was the same to the byte before and after.
+
 What is **not** in it yet, because the copies differ and sharing them changes code, not just where it lives: each
-plugin's `Theme` (the shared part already sits in `shared/`), HALO (SHIV's and WUJI's have grown apart), MUGSHOT's own
-`Clipper` and `Limiter`, the kick map's readers (each in its plugin's namespace), and SCRAM's and SHIV's own link and
-song map readers. Each of those needs a pass that compares renders and window snapshots before and after.
+plugin's `Theme` (the shared part already sits in `shared/`), HALO (SHIV's and WUJI's have grown apart), MUGSHOT's
+`Limiter` (an older copy of FELONY's: sharing it changes MUGSHOT's sound), and SCRAM's and SHIV's own link and song map
+readers. Each of those needs a pass that compares renders and window snapshots before and after.
 
 ## Changing shared code
 
