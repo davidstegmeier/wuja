@@ -26,7 +26,7 @@ Lockdown), so the folders can be called anything.
 
 ## What is in it
 
-`copies.cmake` lists every copy: which plugin, which file here, and its path in that plugin's repo. 55 files, 176
+`copies.cmake` lists every copy: which plugin, which file here, and its path in that plugin's repo. 57 files, 180
 copies, as of 11 December 2026:
 
 | Folder | What | Copies in |
@@ -38,7 +38,8 @@ copies, as of 11 December 2026:
 | | The vocal map's reader (`VocalMapReader`) | SHIV, EVICT |
 | | The kick map's reader (`KickMapReader`, EVICT's), in each plugin's namespace (below) | SHIV, FELONY, SCRAM, EVICT, LOCKDOWN |
 | | The link reader (`LinkReader`) | SHIV, LOCKDOWN |
-| | The song map's reader (`SongMapReader`) | MUGSHOT, EVICT |
+| | The song map's reader (`SongMapReader`, with EXHIBIT's maps) | MUGSHOT, EVICT |
+| `link/f2/` | FROM SONG MAP's reader (`SongMapReader`, F2: CLEAR TO DROP's drops), in each plugin's namespace | SHIV, SCRAM |
 | `companion/` | SHIV CUT's carve and its parts (`Carve`, `Bells`, `Curve`, `Linear`, `Notes`, `Svf`, `VocalSources`) | SHIV, EVICT |
 | | The band analyser and FFT (`BandAnalyser`, `Fft`, `Fast`) | WUJI, SHIV, EVICT |
 | `dsp/` | SHIV's EQ: `Filters`, `Dynamics`, `Spectrum` | SHIV, FELONY, EVICT |
@@ -49,6 +50,10 @@ copies, as of 11 December 2026:
 | `tests/` | The carve's tests (`CompanionTests.cpp`) | SHIV, EVICT |
 | `shared/` | The `wuja` library: primitives, WAV, Theme, LookAndFeel, widgets (its own README) | KAI, SCRAM, SHIV, MUGSHOT |
 
+FROM SONG MAP's reader (`link/f2/`) works the same way, with `SongMapPlace.h` defining `WUJA_SONGMAP_NAMESPACE`. MUGSHOT's
+and EVICT's song map reader (`link/SongMapReader.*`) reads the same maps but is another implementation (EXHIBIT's maps
+too, this process only); making the two one is a change of code, for later.
+
 The kick map's reader is one file in five namespaces: each plugin keeps a `KickMapPlace.h` beside it (not shared) that
 includes its kick types and defines `WUJA_KICKMAP_NAMESPACE` (xiao, hong, taixu, evict, lockdown), and the reader is
 `<that namespace>::link`. Sharing it carried EVICT's ROLE KICK (an EVICT on the kick track as a source) to SHIV,
@@ -57,8 +62,9 @@ using-declaration); a kit rendered through it was the same to the byte before an
 
 What is **not** in it yet, because the copies differ and sharing them changes code, not just where it lives: each
 plugin's `Theme` (the shared part already sits in `shared/`), HALO (SHIV's and WUJI's have grown apart), MUGSHOT's
-`Limiter` (an older copy of FELONY's: sharing it changes MUGSHOT's sound), and SCRAM's and SHIV's own link and song map
-readers. Each of those needs a pass that compares renders and window snapshots before and after.
+`Limiter` (an older copy of FELONY's: sharing it changes MUGSHOT's sound), SCRAM's and SHIV's own link readers (grown
+apart), and the two song map readers (above). Each of those needs a pass that compares renders and window snapshots
+before and after.
 
 ## Changing shared code
 

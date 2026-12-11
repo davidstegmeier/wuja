@@ -50,6 +50,8 @@ set(WUJA_COPIES
     "Xiao|tests/CompanionTests.cpp|tests/CompanionTests.cpp"
     "Xiao|link/KickMapReader.cpp|src/link/KickMapReader.cpp"
     "Xiao|link/KickMapReader.h|src/link/KickMapReader.h"
+    "Xiao|link/f2/SongMapReader.cpp|src/link/SongMapReader.cpp"
+    "Xiao|link/f2/SongMapReader.h|src/link/SongMapReader.h"
     # Hong
     "Hong|dsp/Clipper.h|src/dsp/Clipper.h"
     "Hong|dsp/Dynamics.h|src/dsp/resonance/Dynamics.h"
@@ -121,6 +123,8 @@ set(WUJA_COPIES
     "Taixu|shared/src/ui/Widgets.cpp|shared/src/ui/Widgets.cpp"
     "Taixu|link/KickMapReader.cpp|src/plugin/link/KickMapReader.cpp"
     "Taixu|link/KickMapReader.h|src/plugin/link/KickMapReader.h"
+    "Taixu|link/f2/SongMapReader.cpp|src/plugin/link/SongMapReader.cpp"
+    "Taixu|link/f2/SongMapReader.h|src/plugin/link/SongMapReader.h"
     # Wuji
     "Wuji|companion/dsp/BandAnalyser.cpp|src/companion/dsp/BandAnalyser.cpp"
     "Wuji|companion/dsp/BandAnalyser.h|src/companion/dsp/BandAnalyser.h"
