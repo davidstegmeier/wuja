@@ -182,6 +182,8 @@ set(WUJA_COPIES
     "Evict|link/KickMapReader.h|src/link/KickMapReader.h"
     "Evict|ui/Theme.cpp|src/plugin/ui/Theme.cpp"
     "Evict|ui/Theme.h|src/plugin/ui/Theme.h"
+    "Evict|ui/Controls.cpp|src/plugin/ui/Controls.cpp"
+    "Evict|ui/Controls.h|src/plugin/ui/Controls.h"
     # Lockdown
     "Lockdown|dsp/Clipper.h|src/dsp/Clipper.h"
     "Lockdown|dsp/Oversampler.cpp|src/dsp/Oversampler.cpp"
@@ -196,4 +198,6 @@ set(WUJA_COPIES
     "Lockdown|link/KickMapReader.h|src/link/KickMapReader.h"
     "Lockdown|ui/Theme.cpp|src/plugin/ui/Theme.cpp"
     "Lockdown|ui/Theme.h|src/plugin/ui/Theme.h"
+    "Lockdown|ui/Controls.cpp|src/plugin/ui/Controls.cpp"
+    "Lockdown|ui/Controls.h|src/plugin/ui/Controls.h"
 )

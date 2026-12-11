@@ -26,7 +26,7 @@ Lockdown), so the folders can be called anything.
 
 ## What is in it
 
-`copies.cmake` lists every copy: which plugin, which file here, and its path in that plugin's repo. 59 files, 186
+`copies.cmake` lists every copy: which plugin, which file here, and its path in that plugin's repo. 61 files, 190
 copies, as of 11 December 2026:
 
 | Folder | What | Copies in |
@@ -49,6 +49,7 @@ copies, as of 11 December 2026:
 | `render/` | `Timing.h` | SHIV, EVICT |
 | `tests/` | The carve's tests (`CompanionTests.cpp`) | SHIV, EVICT |
 | `ui/` | SHIV's look (`Theme`: skins, typefaces, materials, the brand), in each plugin's namespace (below) | SHIV, EVICT, LOCKDOWN |
+| | SHIV's controls as EVICT took them (`Controls`: dials, switches, segmented choices), in the Theme's namespace | EVICT, LOCKDOWN |
 | `shared/` | The `wuja` library: primitives, WAV, Theme, LookAndFeel, widgets (its own README) | KAI, SCRAM, SHIV, MUGSHOT |
 
 FROM SONG MAP's reader (`link/f2/`) works the same way, with `SongMapPlace.h` defining `WUJA_SONGMAP_NAMESPACE`. MUGSHOT's
@@ -65,6 +66,8 @@ SHIV's `Theme` (`ui/`) works the same way: each plugin's `ThemePlace.h` (not sha
 `WUJA_THEME_DATA`, the binary data with the Barlow typefaces and the artist's logo. The only change of code in sharing it:
 `productBrand` takes the name and, for SHIV CUT, a tail in the accent colour (`"SHIV", "CUT"`). EVICT's 54 window
 snapshots and SHIV's, SHIV CUT's and LOCKDOWN's windows were the same to the pixel before and after.
+`Controls` uses the Theme's namespace; EVICT's ROLE button moved to its own file (`RoleButton`), and what is left is
+LOCKDOWN's copy to the byte. SHIV's own controls have grown more (hold and number buttons, rings) and stay SHIV's.
 
 What is **not** in it yet, because the copies differ and sharing them changes code, not just where it lives: the
 other plugins' own `Theme` (FELONY's, VERDICT's, MUGSHOT's, KAI's, SCRAM's; the shared part already sits in
