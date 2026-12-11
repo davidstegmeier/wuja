@@ -52,6 +52,8 @@ set(WUJA_COPIES
     "Xiao|link/KickMapReader.h|src/link/KickMapReader.h"
     "Xiao|link/f2/SongMapReader.cpp|src/link/SongMapReader.cpp"
     "Xiao|link/f2/SongMapReader.h|src/link/SongMapReader.h"
+    "Xiao|ui/Theme.cpp|src/plugin/ui/Theme.cpp"
+    "Xiao|ui/Theme.h|src/plugin/ui/Theme.h"
     # Hong
     "Hong|dsp/Clipper.h|src/dsp/Clipper.h"
     "Hong|dsp/Dynamics.h|src/dsp/resonance/Dynamics.h"
@@ -178,6 +180,8 @@ set(WUJA_COPIES
     "Evict|tests/CompanionTests.cpp|tests/companion/CompanionTests.cpp"
     "Evict|link/KickMapReader.cpp|src/link/KickMapReader.cpp"
     "Evict|link/KickMapReader.h|src/link/KickMapReader.h"
+    "Evict|ui/Theme.cpp|src/plugin/ui/Theme.cpp"
+    "Evict|ui/Theme.h|src/plugin/ui/Theme.h"
     # Lockdown
     "Lockdown|dsp/Clipper.h|src/dsp/Clipper.h"
     "Lockdown|dsp/Oversampler.cpp|src/dsp/Oversampler.cpp"
@@ -190,4 +194,6 @@ set(WUJA_COPIES
     "Lockdown|link/LinkReader.h|src/link/LinkReader.h"
     "Lockdown|link/KickMapReader.cpp|src/link/KickMapReader.cpp"
     "Lockdown|link/KickMapReader.h|src/link/KickMapReader.h"
+    "Lockdown|ui/Theme.cpp|src/plugin/ui/Theme.cpp"
+    "Lockdown|ui/Theme.h|src/plugin/ui/Theme.h"
 )

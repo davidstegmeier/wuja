@@ -26,7 +26,7 @@ Lockdown), so the folders can be called anything.
 
 ## What is in it
 
-`copies.cmake` lists every copy: which plugin, which file here, and its path in that plugin's repo. 57 files, 180
+`copies.cmake` lists every copy: which plugin, which file here, and its path in that plugin's repo. 59 files, 186
 copies, as of 11 December 2026:
 
 | Folder | What | Copies in |
@@ -48,6 +48,7 @@ copies, as of 11 December 2026:
 | | The vocal tap (`VocalTap`) | WUJI, SHIV, EVICT |
 | `render/` | `Timing.h` | SHIV, EVICT |
 | `tests/` | The carve's tests (`CompanionTests.cpp`) | SHIV, EVICT |
+| `ui/` | SHIV's look (`Theme`: skins, typefaces, materials, the brand), in each plugin's namespace (below) | SHIV, EVICT, LOCKDOWN |
 | `shared/` | The `wuja` library: primitives, WAV, Theme, LookAndFeel, widgets (its own README) | KAI, SCRAM, SHIV, MUGSHOT |
 
 FROM SONG MAP's reader (`link/f2/`) works the same way, with `SongMapPlace.h` defining `WUJA_SONGMAP_NAMESPACE`. MUGSHOT's
@@ -60,8 +61,14 @@ includes its kick types and defines `WUJA_KICKMAP_NAMESPACE` (xiao, hong, taixu,
 FELONY and SCRAM, whose copies had missed it. MUGSHOT takes FELONY's clipper in FELONY's namespace (its bus has a
 using-declaration); a kit rendered through it was the same to the byte before and after.
 
-What is **not** in it yet, because the copies differ and sharing them changes code, not just where it lives: each
-plugin's `Theme` (the shared part already sits in `shared/`), HALO (SHIV's and WUJI's have grown apart), MUGSHOT's
+SHIV's `Theme` (`ui/`) works the same way: each plugin's `ThemePlace.h` (not shared) defines `WUJA_THEME_NAMESPACE` and
+`WUJA_THEME_DATA`, the binary data with the Barlow typefaces and the artist's logo. The only change of code in sharing it:
+`productBrand` takes the name and, for SHIV CUT, a tail in the accent colour (`"SHIV", "CUT"`). EVICT's 54 window
+snapshots and SHIV's, SHIV CUT's and LOCKDOWN's windows were the same to the pixel before and after.
+
+What is **not** in it yet, because the copies differ and sharing them changes code, not just where it lives: the
+other plugins' own `Theme` (FELONY's, VERDICT's, MUGSHOT's, KAI's, SCRAM's; the shared part already sits in
+`shared/`), HALO (SHIV's and WUJI's have grown apart), MUGSHOT's
 `Limiter` (an older copy of FELONY's: sharing it changes MUGSHOT's sound), SCRAM's and SHIV's own link readers (grown
 apart), and the two song map readers (above). Each of those needs a pass that compares renders and window snapshots
 before and after.
