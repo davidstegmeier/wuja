@@ -26,7 +26,7 @@ Lockdown), so the folders can be called anything.
 
 ## What is in it
 
-`copies.cmake` lists every copy: which plugin, which file here, and its path in that plugin's repo. 61 files, 190
+`copies.cmake` lists every copy: which plugin, which file here, and its path in that plugin's repo. 65 files, 199
 copies, as of 11 December 2026:
 
 | Folder | What | Copies in |
@@ -46,8 +46,11 @@ copies, as of 11 December 2026:
 | | FELONY's `Clipper` | FELONY, LOCKDOWN, MUGSHOT |
 | | FELONY's `Oversampler` | FELONY, LOCKDOWN |
 | | The vocal tap (`VocalTap`) | WUJI, SHIV, EVICT |
+| | RESONANCE (`Resonance`, EVICT's port of SHIV's), through a `ResonancePlace.h` each plugin keeps for its includes | FELONY, EVICT |
 | `render/` | `Timing.h` | SHIV, EVICT |
 | `tests/` | The carve's tests (`CompanionTests.cpp`) | SHIV, EVICT |
+| | The test programs' checks (`Check.h`) | FELONY, EVICT, LOCKDOWN |
+| `util/` | `FromChars.h`: numbers read and written the same on every platform | SHIV, LOCKDOWN |
 | `ui/` | SHIV's look (`Theme`: skins, typefaces, materials, the brand), in each plugin's namespace (below) | SHIV, EVICT, LOCKDOWN |
 | | SHIV's controls as EVICT took them (`Controls`: dials, switches, segmented choices), in the Theme's namespace | EVICT, LOCKDOWN |
 | `shared/` | The `wuja` library: primitives, WAV, Theme, LookAndFeel, widgets (its own README) | KAI, SCRAM, SHIV, MUGSHOT |
@@ -68,6 +71,8 @@ SHIV's `Theme` (`ui/`) works the same way: each plugin's `ThemePlace.h` (not sha
 snapshots and SHIV's, SHIV CUT's and LOCKDOWN's windows were the same to the pixel before and after.
 `Controls` uses the Theme's namespace; EVICT's ROLE button moved to its own file (`RoleButton`), and what is left is
 LOCKDOWN's copy to the byte. SHIV's own controls have grown more (hold and number buttons, rings) and stay SHIV's.
+RESONANCE's two copies differed only in where they find their headers: `ResonancePlace.h` includes them, and FELONY's
+and EVICT's compiled `Resonance.cpp` are the same to the byte, before and after.
 
 What is **not** in it yet, because the copies differ and sharing them changes code, not just where it lives: the
 other plugins' own `Theme` (FELONY's, VERDICT's, MUGSHOT's, KAI's, SCRAM's; the shared part already sits in

@@ -54,6 +54,7 @@ set(WUJA_COPIES
     "Xiao|link/f2/SongMapReader.h|src/link/SongMapReader.h"
     "Xiao|ui/Theme.cpp|src/plugin/ui/Theme.cpp"
     "Xiao|ui/Theme.h|src/plugin/ui/Theme.h"
+    "Xiao|util/FromChars.h|src/FromChars.h"
     # Hong
     "Hong|dsp/Clipper.h|src/dsp/Clipper.h"
     "Hong|dsp/Dynamics.h|src/dsp/resonance/Dynamics.h"
@@ -69,6 +70,9 @@ set(WUJA_COPIES
     "Hong|link/LinkBoard.h|src/plugin/LinkBoard.h"
     "Hong|link/KickMapReader.cpp|src/plugin/KickMapReader.cpp"
     "Hong|link/KickMapReader.h|src/plugin/KickMapReader.h"
+    "Hong|dsp/Resonance.cpp|src/dsp/resonance/Resonance.cpp"
+    "Hong|dsp/Resonance.h|src/dsp/resonance/Resonance.h"
+    "Hong|tests/Check.h|tests/Check.h"
     # Heng
     "Heng|link/FelonyBoard.cpp|src/link/FelonyBoard.cpp"
     "Heng|link/FelonyBoard.h|src/link/FelonyBoard.h"
@@ -184,6 +188,9 @@ set(WUJA_COPIES
     "Evict|ui/Theme.h|src/plugin/ui/Theme.h"
     "Evict|ui/Controls.cpp|src/plugin/ui/Controls.cpp"
     "Evict|ui/Controls.h|src/plugin/ui/Controls.h"
+    "Evict|dsp/Resonance.cpp|src/dsp/Resonance.cpp"
+    "Evict|dsp/Resonance.h|src/dsp/Resonance.h"
+    "Evict|tests/Check.h|tests/Check.h"
     # Lockdown
     "Lockdown|dsp/Clipper.h|src/dsp/Clipper.h"
     "Lockdown|dsp/Oversampler.cpp|src/dsp/Oversampler.cpp"
@@ -200,4 +207,6 @@ set(WUJA_COPIES
     "Lockdown|ui/Theme.h|src/plugin/ui/Theme.h"
     "Lockdown|ui/Controls.cpp|src/plugin/ui/Controls.cpp"
     "Lockdown|ui/Controls.h|src/plugin/ui/Controls.h"
+    "Lockdown|tests/Check.h|tests/Check.h"
+    "Lockdown|util/FromChars.h|src/FromChars.h"
 )
