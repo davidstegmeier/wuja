@@ -55,6 +55,9 @@ set(WUJA_COPIES
     "Xiao|ui/Theme.cpp|src/plugin/ui/Theme.cpp"
     "Xiao|ui/Theme.h|src/plugin/ui/Theme.h"
     "Xiao|util/FromChars.h|src/FromChars.h"
+    "Xiao|remote/Broadcast.cpp|src/remote/Broadcast.cpp"
+    "Xiao|remote/Broadcast.h|src/remote/Broadcast.h"
+    "Xiao|remote/OscPacket.h|src/remote/OscPacket.h"
     # Hong
     "Hong|dsp/Clipper.h|src/dsp/Clipper.h"
     "Hong|dsp/Dynamics.h|src/dsp/resonance/Dynamics.h"
@@ -73,6 +76,9 @@ set(WUJA_COPIES
     "Hong|dsp/Resonance.cpp|src/dsp/resonance/Resonance.cpp"
     "Hong|dsp/Resonance.h|src/dsp/resonance/Resonance.h"
     "Hong|tests/Check.h|tests/Check.h"
+    "Hong|remote/Broadcast.cpp|src/remote/Broadcast.cpp"
+    "Hong|remote/Broadcast.h|src/remote/Broadcast.h"
+    "Hong|remote/OscPacket.h|src/remote/OscPacket.h"
     # Heng
     "Heng|link/FelonyBoard.cpp|src/link/FelonyBoard.cpp"
     "Heng|link/FelonyBoard.h|src/link/FelonyBoard.h"
@@ -146,6 +152,9 @@ set(WUJA_COPIES
     "Wuji|link/VocalFrame.h|src/link/VocalFrame.h"
     "Wuji|link/VocalMap.cpp|src/link/VocalMap.cpp"
     "Wuji|link/VocalMap.h|src/link/VocalMap.h"
+    "Wuji|remote/Broadcast.cpp|src/remote/Broadcast.cpp"
+    "Wuji|remote/Broadcast.h|src/remote/Broadcast.h"
+    "Wuji|remote/OscPacket.h|src/remote/OscPacket.h"
     # Evict
     "Evict|companion/dsp/BandAnalyser.cpp|src/companion/dsp/BandAnalyser.cpp"
     "Evict|companion/dsp/BandAnalyser.h|src/companion/dsp/BandAnalyser.h"
